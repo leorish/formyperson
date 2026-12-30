@@ -1,0 +1,593 @@
+.bsb-scope {
+  --berry-background: #C85A7C;
+  --dusty-rose: #D77D98;
+  --baby-pink: #F2B8C8;
+  --powder-pink: #F5CAD5;
+  --blush-pink: #F8DCE3;
+  --ballet-pink: #FCE8ED;
+  --warm-ivory: #FFFAF9;
+  --vintage-cream: #F3EDDF;
+  --raspberry: #B51E56;
+  --burgundy: #8E3657;
+  --muted-mauve: #A76980;
+  --rose-gold: #CFA49B;
+  --pastel-mint: #B8DCD3;
+  --pastel-blue: #B8D9E8;
+  --butter-yellow: #F2D991;
+  --vintage-olive: #A4A478;
+  --champagne-gold: #D0B780;
+
+  --shadow-sticker: 0 2px 3px rgba(105, 43, 65, 0.14);
+  --shadow-paper: 2px 4px 9px rgba(112, 54, 73, 0.15);
+  --shadow-photo: 3px 5px 12px rgba(84, 44, 57, 0.19);
+  --shadow-sheet: 0 8px 24px rgba(86, 26, 48, 0.22), 0 2px 6px rgba(86, 26, 48, 0.14);
+}
+
+.bsb-scope {
+  color: var(--burgundy);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Font utility classes */
+.font-abril { font-family: 'Abril Fatface', Georgia, serif; }
+.font-alfa { font-family: 'Alfa Slab One', Georgia, serif; }
+.font-playfair { font-family: 'Playfair Display', Georgia, serif; }
+.font-fredoka { font-family: 'Fredoka', sans-serif; }
+.font-allura { font-family: 'Allura', cursive; }
+.font-caveat { font-family: 'Caveat', cursive; }
+.font-cormorant { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+/* Clean neutral outer slide stage */
+.berry-tabletop {
+  background-color: #ffffff;
+}
+
+/* Full-page slide base */
+.scrapbook-sheet {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 768px) {
+  .scrapbook-sheet {
+    height: 100dvh;
+    min-height: 600px;
+  }
+}
+
+@media (max-width: 767px) {
+  .scrapbook-sheet.mobile-tall {
+    height: auto;
+    min-height: 100dvh;
+  }
+}
+
+/* Tactile fine paper noise overlay (never blocks pointer events) */
+.paper-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.045;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Subtle cloudy printed cardstock variation — beats global .paper-grain */
+.bsb-scope .pink-cardstock,
+.bsb-scope .pink-cardstock.paper-grain {
+  background-color: var(--baby-pink);
+  background-image:
+    radial-gradient(circle at 22% 28%, rgba(255, 250, 249, 0.28), transparent 48%),
+    radial-gradient(circle at 82% 74%, rgba(215, 125, 152, 0.16), transparent 52%),
+    linear-gradient(135deg, rgba(252, 232, 237, 0.22) 0%, rgba(242, 184, 200, 0) 60%, rgba(215, 125, 152, 0.12) 100%);
+}
+
+.bsb-scope .ivory-cardstock,
+.bsb-scope .ivory-cardstock.paper-grain {
+  background-color: var(--warm-ivory);
+  background-image:
+    radial-gradient(circle at 18% 18%, rgba(243, 237, 223, 0.45), transparent 55%),
+    radial-gradient(circle at 88% 85%, rgba(248, 220, 227, 0.28), transparent 50%);
+}
+
+.bsb-scope .paper-grain {
+  background-size: auto;
+  background-position: 0 0;
+}
+
+/* Scalloped / postage stamp stationery card */
+.scalloped-paper {
+  position: relative;
+  background-color: #F4DCE1;
+  background-image:
+    radial-gradient(circle at 25% 20%, rgba(255, 250, 249, 0.45), transparent 60%),
+    linear-gradient(180deg, rgba(248, 220, 227, 0.5), rgba(241, 209, 217, 0.65));
+  mask-image:
+    radial-gradient(circle at 50% 0%, transparent 4.5px, #000 5px),
+    radial-gradient(circle at 50% 100%, transparent 4.5px, #000 5px),
+    radial-gradient(circle at 0% 50%, transparent 4.5px, #000 5px),
+    radial-gradient(circle at 100% 50%, transparent 4.5px, #000 5px);
+  mask-size: 18px 100%, 18px 100%, 100% 18px, 100% 18px;
+  mask-position: top left, bottom left, top left, top right;
+  mask-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  mask-composite: intersect;
+  -webkit-mask-composite: source-in;
+}
+
+/* Slightly rough handmade torn paper edge */
+.torn-paper-right {
+  clip-path: polygon(
+    0% 0%, 96% 0%, 98% 4%, 93% 9%, 99% 15%, 94% 21%, 98% 28%, 92% 35%, 97% 42%,
+    93% 49%, 99% 56%, 92% 63%, 97% 70%, 91% 78%, 98% 85%, 93% 92%, 97% 100%, 0% 100%
+  );
+}
+
+.torn-note-edge {
+  clip-path: polygon(
+    1% 1%, 14% 0%, 28% 1.2%, 44% 0.2%, 62% 1%, 79% 0%, 99% 0.8%,
+    100% 18%, 99.1% 36%, 100% 54%, 99.2% 74%, 100% 99%,
+    84% 99.2%, 66% 100%, 49% 99%, 31% 100%, 15% 99.1%, 0.6% 99.6%,
+    0% 81%, 0.9% 62%, 0% 42%, 0.8% 22%
+  );
+}
+
+/* Scroll reveal animation classes */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(22px);
+}
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Keyframes */
+@keyframes floatSparkle {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.85);
+    opacity: 0;
+  }
+  18% {
+    opacity: var(--sparkle-opacity, 0.35);
+  }
+  82% {
+    opacity: var(--sparkle-opacity, 0.35);
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 12px), -70px, 0) rotate(45deg) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes butterflyFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(var(--base-rot, 12deg)) scale(1);
+  }
+  50% {
+    transform: translate3d(-4px, -7px, 0) rotate(calc(var(--base-rot, 12deg) + 4deg)) scale(1.02);
+  }
+}
+
+@keyframes heartBreathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.016);
+  }
+}
+
+@keyframes letterPlace {
+  0% {
+    opacity: 0;
+    transform: translateY(-14px) scale(0.88) rotate(calc(var(--rot, 0deg) * 1.8));
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(var(--rot, 0deg));
+  }
+}
+
+@keyframes drawHandCircle {
+  from {
+    stroke-dashoffset: 160;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ribbonSway {
+  0%, 100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+@keyframes discoPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes sparkleBurst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(0.5) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx), var(--ty)) scale(1.15) rotate(90deg);
+  }
+}
+
+@keyframes confettiFall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.6);
+  }
+  12% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--cx, 30px), var(--cy, 220px), 0) rotate(var(--cr, 320deg)) scale(1);
+  }
+}
+
+@keyframes heartFloatUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.7);
+  }
+  20% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-90px) translateX(var(--hx, 14px)) scale(1.15);
+  }
+}
+
+@keyframes cursorTrailFade {
+  0% {
+    opacity: 0.7;
+    transform: translate(-50%, -50%) scale(0.7) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, calc(-50% - 14px)) scale(1.15) rotate(45deg);
+  }
+}
+
+.animate-butterfly {
+  animation: butterflyFloat 6.8s ease-in-out infinite;
+}
+
+.animate-heart-breathe {
+  animation: heartBreathe 4.2s ease-in-out infinite;
+}
+
+.animate-ribbon-sway {
+  transform-origin: top center;
+  animation: ribbonSway 5.5s ease-in-out infinite;
+}
+
+.animate-letter-place {
+  opacity: 0;
+  animation: letterPlace 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-draw-circle {
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: drawHandCircle 1.25s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards;
+}
+
+/* ============================================================================
+   SLIDE DECK TRANSITIONS & PER-ELEMENT ENTRANCE ANIMATIONS
+   ============================================================================ */
+@keyframes slideStageNext {
+  0% {
+    opacity: 0;
+    transform: translate3d(54px, 0, 0) scale(0.975);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes slideStagePrev {
+  0% {
+    opacity: 0;
+    transform: translate3d(-54px, 0, 0) scale(0.975);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes elSlideLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-34px, 0, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes elSlideRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(34px, 0, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes elPopUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0) scale(0.93);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes elDropDown {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -24px, 0) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes elButtonPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35) rotate(calc(var(--btn-rot, 0deg) - 25deg));
+  }
+  70% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.08) rotate(calc(var(--btn-rot, 0deg) + 4deg));
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotate(var(--btn-rot, 0deg));
+  }
+}
+
+@keyframes elPhotoDrop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 32px, 0) scale(0.9) rotate(calc(var(--photo-rot, 0deg) * 2.2));
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1) rotate(var(--photo-rot, 0deg));
+  }
+}
+
+.slide-stage-next {
+  animation: slideStageNext 0.62s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.slide-stage-prev {
+  animation: slideStagePrev 0.62s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-from-left {
+  opacity: 0;
+  animation: elSlideLeft 0.72s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 120ms) both;
+}
+
+.anim-from-right {
+  opacity: 0;
+  animation: elSlideRight 0.72s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 160ms) both;
+}
+
+.anim-pop-up {
+  opacity: 0;
+  animation: elPopUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 140ms) both;
+}
+
+.anim-drop-down {
+  opacity: 0;
+  animation: elDropDown 0.68s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 120ms) both;
+}
+
+.anim-button-pop {
+  opacity: 0;
+  animation: elButtonPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 80ms) both;
+}
+
+.anim-photo-drop {
+  opacity: 0;
+  animation: elPhotoDrop 0.78s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 150ms) both;
+}
+
+@keyframes petalDrift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) rotate(0deg);
+  }
+  12% {
+    opacity: var(--petal-opacity, 0.42);
+  }
+  88% {
+    opacity: var(--petal-opacity, 0.42);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--petal-sway, 40px), 108vh, 0) rotate(240deg);
+  }
+}
+
+@keyframes candleFlicker {
+  0%, 100% {
+    transform: scale(1, 1) rotate(-2deg);
+    opacity: 0.96;
+  }
+  50% {
+    transform: scale(0.92, 1.1) rotate(3deg);
+    opacity: 1;
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0.65;
+    transform: translateY(0) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px) translateX(6px) scale(1.4);
+  }
+}
+
+@keyframes petalBurstUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.6) rotate(0deg);
+  }
+  18% {
+    opacity: 0.92;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--px, 30px), var(--py, -160px), 0) scale(1.05) rotate(var(--pr, 160deg));
+  }
+}
+
+.animate-candle-flame {
+  transform-origin: center bottom;
+  animation: candleFlicker 0.9s ease-in-out infinite;
+}
+
+@keyframes ticketPop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.92) rotate(-2.5deg);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.03) rotate(0.6deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(-0.8deg);
+  }
+}
+
+@keyframes popperWiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(-5deg) scale(1.03);
+  }
+  40% {
+    transform: rotate(4deg) scale(1.04);
+  }
+  60% {
+    transform: rotate(-2deg);
+  }
+}
+
+.animate-ticket-pop {
+  animation: ticketPop 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-popper-wiggle {
+  animation: popperWiggle 2.8s ease-in-out infinite;
+}
+
+/* Focus visibility for keyboard accessibility */
+.bsb-scope button:focus-visible,
+.bsb-scope a:focus-visible,
+.bsb-scope input:focus-visible,
+.bsb-scope textarea:focus-visible,
+.bsb-scope [role="button"]:focus-visible {
+  outline: 2.5px solid var(--raspberry);
+  outline-offset: 3px;
+}
+
+/* Embedded Studio / Preview container override so every slide (1–8) renders with exact geometry */
+@media (min-width: 768px) {
+  .bsb-scope.bsb-embedded .scrapbook-sheet {
+    height: 640px !important;
+    min-height: 640px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .bsb-scope.bsb-embedded .scrapbook-sheet {
+    height: auto !important;
+    min-height: 540px !important;
+  }
+}
+
+.bsb-scope.bsb-embedded {
+  min-height: 540px !important;
+}
+
+/* Keep slide buttons from fighting the editor's top bar */
+.bsb-scope.bsb-embedded .scrapbook-sheet {
+  border-radius: 0 !important;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .bsb-scope .animate-butterfly,
+  .animate-heart-breathe,
+  .animate-ribbon-sway,
+  .animate-letter-place,
+  .animate-draw-circle,
+  .slide-stage-next,
+  .slide-stage-prev,
+  .anim-from-left,
+  .anim-from-right,
+  .anim-pop-up,
+  .anim-drop-down,
+  .anim-button-pop,
+  .anim-photo-drop {
+    animation: none !important;
+    opacity: 1 !important;
+    stroke-dashoffset: 0 !important;
+  }
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

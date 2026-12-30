@@ -1,0 +1,2434 @@
+
+# FOR MY PERSON — COMPLETE FULL-STACK WEBSITE DEVELOPMENT MASTER PROMPT
+
+## 01. ROLE AND RESPONSIBILITY
+
+Act as an award-winning creative web developer, senior full-stack engineer, Gen Z consumer product designer, UI/UX specialist, creative director, motion designer and scalable SaaS architect.
+
+Design and develop a complete, production-quality web platform named **ForMyPerson**.
+
+The platform is a personalised digital gifting marketplace where users can discover beautiful interactive website templates, customise them with personal photographs, messages, memories and music, purchase them and generate unique shareable websites for people they care about.
+
+Do not create an ordinary website builder.
+
+Do not create a corporate SaaS landing page.
+
+Do not create a generic e-commerce storefront.
+
+Create an emotionally engaging, highly interactive, visually memorable digital experience that Gen Z users would genuinely want to explore, purchase from, recommend to friends and share on social media.
+
+The website itself should demonstrate the emotional and interactive experiences that customers can create.
+
+The main homepage is the highest visual and creative priority.
+
+---
+
+# 02. BRAND IDENTITY
+
+Brand name: ForMyPerson
+
+Primary tagline:
+
+"Some feelings deserve more than a text."
+
+Secondary tagline:
+
+"Make them a little corner of the internet."
+
+Brand positioning:
+
+A personalised digital gifting platform for the people who matter most.
+
+Brand mission:
+
+Help people express emotions through beautiful, interactive, personalised digital experiences.
+
+Brand personality:
+
+- Warm.
+- Emotionally intelligent.
+- Playful.
+- Nostalgic.
+- Friendly.
+- Intimate.
+- Creative.
+- Youthful.
+- Slightly imperfect in an artistic way.
+- Romantic without excluding friendship and family.
+- Premium without feeling expensive or inaccessible.
+
+The website must appeal primarily to Gen Z and young adults.
+
+Use emotionally relatable copy instead of traditional sales language.
+
+Avoid phrases such as:
+
+- Revolutionary digital solutions.
+- Next-generation website builder.
+- Unlock your potential.
+- Seamless digital transformation.
+- Industry-leading platform.
+
+Use natural copy such as:
+
+- For the person you send every reel to.
+- For the one who feels like home.
+- For your favourite notification.
+- For the person who knows all your lore.
+- For your favourite chaos partner.
+- For the one you wish was here.
+- Because a paragraph isn't always enough.
+- Turn your camera roll into something they will keep.
+- Make something only the two of you understand.
+- A little corner of the internet, just for them.
+- Not another boring birthday text.
+- Your memories deserve their own little universe.
+
+Do not overuse Gen Z slang. The brand should feel authentic rather than like a company attempting to imitate young people.
+
+---
+
+# 03. BUSINESS CONCEPT
+
+ForMyPerson must support multiple occasions.
+
+Initial categories:
+
+- Birthdays.
+- Anniversaries.
+- Valentine's Day.
+- New Year.
+- Friendship.
+- Long-distance relationships.
+- Love confessions.
+- Apologies.
+- Thank you.
+- Congratulations.
+- Graduation.
+- Farewell.
+- Christmas.
+- Family celebrations.
+- Just because.
+- Custom occasions.
+
+The platform must support unlimited future categories and templates.
+
+Do not hardcode the marketplace around birthdays.
+
+The birthday scrapbook template is only the first product within a larger marketplace.
+
+Each template is a reusable website experience with its own:
+
+- Design.
+- Layout.
+- Interactive elements.
+- Animation system.
+- Customisable fields.
+- Media requirements.
+- Preview.
+- Pricing eligibility.
+- Template version.
+- Category.
+
+Customers must be able to create their own version without modifying the underlying template code.
+
+---
+
+# 04. GLOBAL VISUAL DESIGN SYSTEM
+
+Create a distinctive aesthetic that combines:
+
+- Pinterest-inspired visual storytelling.
+- Vintage digital scrapbooks.
+- Contemporary editorial typography.
+- Handwritten notes.
+- Film photography.
+- Polaroid photographs.
+- Soft paper textures.
+- Indie magazine compositions.
+- Minimal nostalgic illustrations.
+- Delicate decorative stickers.
+- Modern interactive web design.
+
+The design should feel handcrafted rather than automatically generated.
+
+Avoid AI-generated-looking interface design.
+
+Strictly avoid:
+
+- Excessive glassmorphism.
+- Generic purple gradients.
+- Excessive neon.
+- Repetitive rounded cards.
+- Generic SaaS illustrations.
+- Random floating geometric shapes.
+- Excessive emojis.
+- Excessive shadows.
+- Unnecessary 3D objects.
+- Huge empty hero sections.
+- Generic stock photography.
+- Overly corporate navigation.
+- Excessive visual clutter.
+
+## Colour palette
+
+Primary paper background: #F8F5EE
+
+Secondary cream: #FFFDF8
+
+Primary text: #25231F
+
+Cherry red: #B64B5C
+
+Deep burgundy: #762C3D
+
+Soft blush: #F0CED5
+
+Muted sage: #C8CFB7
+
+Dusty lilac: #D9CDEC
+
+Warm beige: #D8C9B6
+
+Muted secondary text: #77716B
+
+Use a consistent colour system.
+
+Allow different homepage sections to introduce subtle paper, blush, sage and lilac backgrounds while maintaining visual harmony.
+
+## Typography
+
+Use three controlled typography roles:
+
+1. Editorial serif typography for large emotional headlines.
+2. Clean contemporary sans-serif typography for navigation, buttons and functional information.
+3. Handwritten typography for personal notes, annotations and decorative messages.
+
+Suggested fonts:
+
+- Cormorant Garamond or Playfair Display for editorial headlines.
+- DM Sans or Manrope for interface typography.
+- Caveat for handwritten annotations.
+
+Use typography as a major visual design element.
+
+Maintain strong contrast and readability.
+
+Do not make every heading handwritten.
+
+## Textures
+
+Use lightweight paper textures, subtle grain, film borders, handwritten lines, tape, postage stamps and small hearts.
+
+Do not use massive background images that reduce website performance.
+
+Prefer CSS and optimised SVG decorations.
+
+---
+
+# 05. MAIN HOMEPAGE — HIGHEST PRIORITY
+
+The homepage must be the most visually impressive part of the platform.
+
+It should feel like an interactive emotional journey rather than a conventional landing page.
+
+The first impression should immediately communicate:
+
+"This is a place where I can create something special for someone I care about."
+
+Build the homepage using the following sections.
+
+---
+
+## HOMEPAGE SECTION 01 — INTERACTIVE OPENING EXPERIENCE
+
+Create a brief, optional opening animation for first-time visitors.
+
+Display a small vintage envelope in the centre of a warm paper background.
+
+The envelope contains a small handwritten message:
+
+"Hey, you."
+
+The envelope gently opens.
+
+A letter emerges with the message:
+
+"Thinking about someone?"
+
+Then reveal the ForMyPerson wordmark and transition into the homepage hero.
+
+Animation duration should be approximately 1–1.5 seconds.
+
+Do not force users to click before accessing the website.
+
+Allow the animation to be skipped.
+
+Do not replay the introduction on every internal navigation.
+
+Respect reduced-motion preferences.
+
+The opening must not significantly delay access to the main website.
+
+---
+
+## HOMEPAGE SECTION 02 — NAVIGATION
+
+Create a minimal, premium navigation bar.
+
+Desktop navigation:
+
+Left:
+
+ForMyPerson wordmark with a small custom heart symbol.
+
+Centre:
+
+- Explore templates.
+- Occasions.
+- How it works.
+- Pricing.
+
+Right:
+
+- My creations.
+- Create a surprise.
+
+The primary CTA should use a cherry-red or charcoal background.
+
+Use a subtle handwritten underline on hover.
+
+Navigation should remain accessible while scrolling.
+
+When the visitor scrolls, transform the navigation into a compact sticky header.
+
+Mobile navigation:
+
+- Brand wordmark.
+- Menu button.
+- Accessible mobile navigation drawer.
+- Clear Create button.
+
+Avoid overcrowding the mobile header.
+
+---
+
+## HOMEPAGE SECTION 03 — HERO: SOME FEELINGS DESERVE MORE THAN A TEXT
+
+This is the most important section.
+
+Create a full, immersive editorial composition.
+
+Main headline:
+
+"Some feelings deserve more than a text."
+
+Highlight the words "more than a text" using a subtle handwritten underline or cherry-red italic typography.
+
+Supporting copy:
+
+"Turn your favourite photos, little memories and unsent paragraphs into a personalised website for someone special."
+
+Primary CTA:
+
+"Create something for your person"
+
+Secondary CTA:
+
+"Explore the templates"
+
+Small reassurance:
+
+"No coding. Just your feelings."
+
+## Hero visual composition
+
+Do not use a generic hero image.
+
+Create an interactive scrapbook composition using individually rendered visual elements.
+
+Include:
+
+- A partially opened envelope.
+- Two or three overlapping Polaroid photographs.
+- A small handwritten love note.
+- A vintage birthday ticket.
+- A tiny calendar with a heart around a date.
+- A decorative postage stamp.
+- A small hand-drawn flower.
+- A paper ribbon.
+- A photograph with masking tape.
+- A small annotation reading "made with love".
+
+The photographs and notes should appear arranged naturally around the headline without obstructing text.
+
+Use real HTML elements, SVG decorations and optimised images.
+
+The collage should be responsive.
+
+On desktop, allow a more spacious asymmetric arrangement.
+
+On mobile, simplify the composition while retaining its emotional character.
+
+## Hero interactions
+
+When the visitor moves their pointer:
+
+- Foreground photographs move slightly.
+- Paper layers respond with subtle parallax.
+- The envelope reacts gently.
+- Small decorative hearts respond to nearby movement.
+
+When the visitor hovers over a Polaroid:
+
+- It gently rotates toward a straight position.
+- It rises slightly.
+- A small handwritten caption appears.
+
+When the visitor taps the envelope:
+
+- Open the envelope.
+- Reveal a small note.
+
+Example note:
+
+"Someone is going to smile because of you today."
+
+Provide touch-friendly interactions on mobile.
+
+Do not rely exclusively on hover.
+
+Avoid excessive cursor tracking or heavy physics simulations.
+
+## Hero animation sequence
+
+On initial load:
+
+0–300 ms: Reveal paper background and navigation.
+
+200–600 ms: Reveal the main headline using a subtle text mask.
+
+400–900 ms: Reveal supporting copy and CTA.
+
+500–1100 ms: Introduce scrapbook elements with gentle staggered motion.
+
+After initial animation, maintain subtle motion only where appropriate.
+
+The hero must remain usable even if animations fail.
+
+---
+
+## HOMEPAGE SECTION 04 — EMOTIONAL SCROLL STORY
+
+Create a scroll-driven typography experience immediately after the hero.
+
+As the visitor scrolls, reveal emotional statements one at a time.
+
+Statement 01:
+
+"For the person you send every reel to."
+
+Statement 02:
+
+"For the one who feels like home."
+
+Statement 03:
+
+"For the person you have 8,000 photos with."
+
+Statement 04:
+
+"For the one you wish was here."
+
+Statement 05:
+
+"For the person who makes ordinary days feel special."
+
+Final statement:
+
+"For your person."
+
+Each statement should be paired with a small corresponding visual element.
+
+Examples:
+
+- Photobooth photographs.
+- A handwritten note.
+- A filmstrip.
+- A tiny envelope.
+- A small flower.
+
+Use scroll-linked reveal animations.
+
+On desktop, optionally create a short sticky storytelling sequence.
+
+On mobile, use natural scrolling and individual section reveals.
+
+Do not hijack scrolling.
+
+Do not trap visitors in long animations.
+
+The final statement should transition naturally into occasion discovery.
+
+---
+
+## HOMEPAGE SECTION 05 — WHO ARE YOU MAKING THIS FOR?
+
+Create an interactive relationship selection experience.
+
+Heading:
+
+"Okay, who's your person?"
+
+Supporting copy:
+
+"Every kind of love deserves its own little website."
+
+Display selectable options:
+
+- My girlfriend.
+- My boyfriend.
+- My partner.
+- My best friend.
+- My crush.
+- My family.
+- Someone I miss.
+- Someone special.
+- Myself.
+
+Each option should have a small visual identity.
+
+For example:
+
+Girlfriend: soft ribbon and flower.
+
+Boyfriend: film photography and handwritten note.
+
+Best friend: photobooth collage.
+
+Crush: folded secret letter.
+
+Family: warm nostalgic photographs.
+
+When an option is selected:
+
+- Animate a subtle heart or selection mark.
+- Update the suggested templates.
+- Update relevant homepage copy where appropriate.
+- Preserve the selection during the current browsing session.
+
+Do not require an account for this interaction.
+
+Include an option to clear the selection.
+
+The selected relationship must never restrict the customer from exploring other templates.
+
+---
+
+## HOMEPAGE SECTION 06 — OCCASION DISCOVERY
+
+Heading:
+
+"What's the occasion?"
+
+Secondary copy:
+
+"Or maybe you don't need one."
+
+Create a beautiful horizontally scrollable collection of occasion cards.
+
+Include:
+
+- Birthday.
+- Anniversary.
+- Valentine's Day.
+- New Year.
+- Friendship.
+- Long Distance.
+- Confession.
+- Apology.
+- Thank You.
+- Just Because.
+- All Occasions.
+
+Each occasion card should have a distinct visual theme.
+
+Birthday:
+
+Vintage calendar, cake illustration and photographs.
+
+Anniversary:
+
+Romantic timeline, Polaroid photographs and handwritten dates.
+
+New Year:
+
+Midnight photography, stars and memory highlights.
+
+Valentine's Day:
+
+Cherry-red envelopes, ribbons and romantic notes.
+
+Friendship:
+
+Playful photobooth pictures and scrapbook stickers.
+
+Long Distance:
+
+Moon, handwritten letters and two-location visual storytelling.
+
+Apology:
+
+Minimal folded letter and soft flowers.
+
+Just Because:
+
+Simple notes, photographs and pressed flowers.
+
+The occasion cards should resemble editorial postcards, not ordinary SaaS category cards.
+
+On hover, animate the card gently.
+
+On click, open the corresponding filtered marketplace.
+
+Support dynamic categories from the database.
+
+Do not hardcode the entire category system.
+
+---
+
+## HOMEPAGE SECTION 07 — FEATURED TEMPLATE MARKETPLACE
+
+Heading:
+
+"Little websites. Big feelings."
+
+Supporting copy:
+
+"Pick a vibe. Make it yours. Send it to your person."
+
+Display a curated collection of featured templates.
+
+Initial template examples:
+
+1. The Birthday Archive.
+2. Our Little Universe.
+3. A Letter I Never Sent.
+4. 365 Days of Us.
+5. Midnight With You.
+6. The Bestie Files.
+7. Until We Meet Again.
+8. Bloom For You.
+9. You, Me & Our Memories.
+10. Another Year With You.
+
+Each template card must include:
+
+- Template thumbnail.
+- Template name.
+- Occasion category.
+- Short emotional description.
+- Starting price.
+- Supported interactions.
+- Preview button.
+- Customise button.
+- Optional new or featured label.
+- Favourite button.
+
+Do not make all cards visually identical.
+
+Use consistent functional structure but allow each thumbnail to express the template's individual aesthetic.
+
+## Template card interactions
+
+On desktop hover:
+
+- Reveal a short animated preview.
+- Display a subtle Preview action.
+- Slightly lift the card.
+- Reveal additional template details.
+
+On mobile:
+
+- Use an explicit preview button.
+- Do not autoplay multiple videos.
+- Keep touch targets large.
+
+Do not show fake previews.
+
+Each available template must have a real interactive demonstration.
+
+Templates that have not been implemented must be clearly labelled Coming Soon and must not be purchasable.
+
+---
+
+## HOMEPAGE SECTION 08 — LIVE PERSONALISATION DEMONSTRATION
+
+This section is extremely important for conversion.
+
+Heading:
+
+"Wait, you can actually make it yours."
+
+Create an interactive live demonstration directly on the homepage.
+
+Display a small birthday scrapbook or love-letter website preview.
+
+Beside the preview, provide a simplified editor.
+
+Editable demonstration fields:
+
+- Their name.
+- Your name.
+- A short message.
+- Accent colour.
+- Sample photograph selection.
+
+When the visitor types a name, the website preview must update immediately.
+
+When the visitor changes the message, the preview must update immediately.
+
+When the visitor selects a colour, the preview must change accordingly.
+
+When the visitor selects a sample photograph, the photograph must appear in the preview.
+
+Provide mobile and desktop preview modes.
+
+Display a handwritten annotation pointing toward the preview:
+
+"See? It's already yours."
+
+CTA:
+
+"Okay, let's make one."
+
+This demonstration should work without login.
+
+Do not store personal demonstration data permanently without a clear user action.
+
+When the user proceeds to the editor, carry forward the demonstration settings where compatible.
+
+Use the actual reusable template renderer.
+
+Do not use a static image to simulate live customisation.
+
+---
+
+## HOMEPAGE SECTION 09 — INTERACTIVE FEATURE PLAYGROUND
+
+Heading:
+
+"More than just photos and paragraphs."
+
+Create a collection of genuinely interactive miniature experiences.
+
+Feature 01: Open a love letter.
+
+Display an envelope. On click, reveal a handwritten message.
+
+Feature 02: Make a wish.
+
+Display an illustrated cake with candles. Allow visitors to tap and extinguish the candles.
+
+Feature 03: Bloom for them.
+
+Display a small illustrated flower. On interaction, animate it blooming and reveal a note.
+
+Feature 04: Our memories.
+
+Display overlapping photographs. Allow visitors to tap and reveal captions.
+
+Feature 05: Press play.
+
+Display a miniature vintage music player with a licensed or original demonstration audio track.
+
+Feature 06: A little secret.
+
+Display a folded note. On click, reveal a surprise message.
+
+Each feature must actually work.
+
+Use these miniature experiences to demonstrate the kinds of interactions available inside the purchased templates.
+
+Do not imply every template contains every feature.
+
+Clearly associate supported interactions with the relevant templates.
+
+Use lazy loading and only animate features when visible.
+
+---
+
+## HOMEPAGE SECTION 10 — HOW IT WORKS
+
+Heading:
+
+"Three little steps. One big smile."
+
+Create a visually engaging three-step storytelling section.
+
+Step 01:
+
+"Pick their vibe."
+
+Show an animated collection of template thumbnails.
+
+Description:
+
+"Choose a website that feels like them."
+
+Step 02:
+
+"Make it personal."
+
+Show photographs being placed into a scrapbook and text being customised.
+
+Description:
+
+"Add your photos, memories, inside jokes and all the things you want to say."
+
+Step 03:
+
+"Send the surprise."
+
+Show a completed website inside a phone and a shareable link.
+
+Description:
+
+"Purchase, publish and send them their own little corner of the internet."
+
+Connect the steps with a hand-drawn animated line.
+
+The line should draw itself as the visitor scrolls.
+
+Use a simple stacked layout on mobile.
+
+Include CTA:
+
+"Let's make someone smile."
+
+---
+
+## HOMEPAGE SECTION 11 — THE RECIPIENT EXPERIENCE
+
+Heading:
+
+"Imagine them opening this."
+
+Create an emotional visual demonstration of the final gift.
+
+Display a realistic mobile device mockup.
+
+Inside the device, show an actual interactive template preview.
+
+The preview should demonstrate:
+
+- Opening a personalised website.
+- Reading a personal greeting.
+- Viewing photographs.
+- Opening a letter.
+- Playing background music where enabled.
+- Revealing a final message.
+
+Beside the phone, display short handwritten notes:
+
+"They weren't expecting this."
+
+"This one's just for them."
+
+"Something they'll probably open again."
+
+Use a gentle scroll-driven animation to move through the demonstration.
+
+Provide a button:
+
+"Experience a sample gift."
+
+The button should open a complete public demonstration website.
+
+Do not use fake customer reactions, fake messages or invented testimonials.
+
+---
+
+## HOMEPAGE SECTION 12 — PRICING
+
+Heading:
+
+"Big feelings don't need a big budget."
+
+Supporting copy:
+
+"Create something meaningful without overthinking the price."
+
+Create three proposed pricing tiers.
+
+All prices, limits and hosting durations must be editable through the admin dashboard.
+
+### LITTLE NOTE — ₹99
+
+Suggested features:
+
+- Selected starter templates.
+- Up to 8 photographs.
+- Personal messages.
+- Basic interactive elements.
+- Mobile-responsive website.
+- Unique shareable link.
+- 30-day hosting.
+
+CTA:
+
+"Make a little surprise."
+
+### MADE WITH LOVE — ₹249
+
+Suggested features:
+
+- Access to eligible premium templates.
+- Up to 40 photographs.
+- Multiple personal notes.
+- Interactive memories.
+- Background music.
+- Advanced animations.
+- Unique shareable link.
+- 90-day hosting.
+
+CTA:
+
+"Make it extra special."
+
+### YOUR LITTLE UNIVERSE — ₹499
+
+Suggested features:
+
+- Access to eligible luxury templates.
+- Up to 60 photographs.
+- Advanced interactions.
+- Voice messages where supported.
+- Additional personalisation options.
+- Optional password protection.
+- One-year hosting.
+
+CTA:
+
+"Go all out."
+
+Use one-time payment pricing.
+
+Do not introduce a recurring subscription unless it is explicitly configured and clearly disclosed.
+
+Show the complete price before payment.
+
+Clearly display hosting duration, template restrictions, media limits and renewal conditions.
+
+Do not use fake discounts.
+
+Do not use artificial countdown timers.
+
+Do not invent original prices to make discounts appear larger.
+
+The middle plan may be visually emphasised, but do not label it Most Popular unless real purchase data supports that claim.
+
+Support both package-based pricing and individual template pricing through a configurable pricing model.
+
+---
+
+## HOMEPAGE SECTION 13 — FOR THE LITTLE THINGS
+
+Create an editorial emotional section.
+
+Heading:
+
+"You don't always need a special occasion."
+
+Display several small notes:
+
+- Because they had a difficult day.
+- Because you're proud of them.
+- Because you miss them.
+- Because you remembered something funny.
+- Because they make you happy.
+- Because you just wanted to.
+
+Finish with:
+
+"Sometimes, being someone's person is reason enough."
+
+Use a warm paper background with handwritten typography and small decorative illustrations.
+
+Include a CTA leading to the Just Because template category.
+
+---
+
+## HOMEPAGE SECTION 14 — SOCIAL PROOF
+
+Create a section for genuine customer feedback.
+
+Heading:
+
+"Little things that meant a lot."
+
+Support:
+
+- Customer reviews.
+- Customer-approved screenshots.
+- Customer-approved reactions.
+- Verified purchase labels.
+- Optional customer names or initials.
+
+Do not invent reviews, customer counts, ratings or reactions.
+
+Do not publish customer-created personal websites as marketing examples without explicit consent.
+
+If no genuine reviews exist at launch, hide this section or display clearly labelled sample template demonstrations instead.
+
+---
+
+## HOMEPAGE SECTION 15 — FAQ
+
+Create a clean accordion with natural conversational questions.
+
+Questions:
+
+"Do I need to know coding?"
+
+"Can I use my own photos?"
+
+"Can I preview everything before paying?"
+
+"Can I add my own music?"
+
+"Will my person need an account?"
+
+"Can I edit my website after publishing?"
+
+"How long will my website stay online?"
+
+"Can I keep the website private?"
+
+"What happens if my payment fails?"
+
+"Can I create a website for an occasion that isn't listed?"
+
+"Can I delete my website?"
+
+Answers must reflect actual implemented functionality and current package settings.
+
+Do not make unsupported promises.
+
+---
+
+## HOMEPAGE SECTION 16 — FINAL EMOTIONAL CTA
+
+Create a visually memorable ending.
+
+Use an oversized handwritten envelope or folded letter composition.
+
+Main heading:
+
+"Someone came to your mind while scrolling, didn't they?"
+
+Supporting text:
+
+"Make them something they'll remember."
+
+Primary CTA:
+
+"Create something for them."
+
+Secondary handwritten note:
+
+"Go on. Make their day."
+
+Animate a small heart or letter opening when the section enters the viewport.
+
+Keep the section elegant and emotionally focused.
+
+---
+
+## HOMEPAGE SECTION 17 — FOOTER
+
+Create a warm, editorial footer.
+
+Display:
+
+ForMyPerson
+
+"Made for the people who make life feel like something."
+
+Navigation:
+
+- Explore templates.
+- Occasions.
+- Pricing.
+- How it works.
+- My creations.
+- Help and support.
+- Contact.
+- Privacy policy.
+- Terms and conditions.
+- Refund policy.
+- Content policy.
+
+Social links should only appear when actual account URLs are configured.
+
+Include a small decorative handwritten message:
+
+"Tell your person you love them."
+
+Do not clutter the footer.
+
+---
+
+# 06. SCROLL ANIMATION AND MOTION DESIGN SYSTEM
+
+Create a cohesive motion language across the main website.
+
+Use Motion for React and selectively use GSAP with ScrollTrigger only where advanced scroll sequences genuinely require it.
+
+Avoid installing multiple animation libraries for the same functionality.
+
+Animation styles:
+
+- Paper unfolding.
+- Handwritten underline drawing.
+- Photograph placement.
+- Filmstrip movement.
+- Soft opacity transitions.
+- Masked typography reveals.
+- Gentle image rotation.
+- Small parallax effects.
+- Envelope opening.
+- Page turning.
+- Staggered text reveals.
+- Interactive flower blooming.
+- Subtle button reactions.
+
+## Motion timing
+
+Button feedback: approximately 150–250 ms.
+
+Small hover animations: approximately 200–350 ms.
+
+Section reveals: approximately 400–700 ms.
+
+Paper and envelope interactions: approximately 500–900 ms.
+
+Avoid unnecessarily long animation sequences.
+
+## Scroll behaviour
+
+Use native scrolling.
+
+Do not hijack the user's scroll wheel.
+
+Do not require users to complete an animation before accessing content.
+
+Do not use heavy scroll effects on every section.
+
+Limit pinned storytelling sections.
+
+On mobile, replace complex pinned animations with lightweight viewport reveals.
+
+Respect prefers-reduced-motion.
+
+All important information must remain accessible without animation.
+
+---
+
+# 07. GEN Z MICRO-INTERACTIONS
+
+Add small, memorable interactions that reward exploration.
+
+Examples:
+
+- A tiny heart appears when a template is favourited.
+- A handwritten underline animates beneath selected navigation items.
+- A Polaroid gently straightens when hovered.
+- A paper note unfolds when clicked.
+- A small sticker changes when selected.
+- A copy-link action displays "It's ready for your person."
+- Successful draft saving displays "Your little masterpiece is safe."
+- Upload completion displays "Memory added."
+- A completed purchase displays a tasteful paper-confetti celebration.
+
+Do not make every interaction animated.
+
+Avoid distracting users from the purchasing journey.
+
+Use friendly language for loading, empty and error states.
+
+Examples:
+
+Empty favourites:
+
+"Nothing saved yet. Find something that feels like them."
+
+Empty projects:
+
+"Your next little masterpiece starts here."
+
+Upload error:
+
+"That photo didn't make it. Let's try again."
+
+Payment failure:
+
+"Your surprise is still safe. You can try the payment again."
+
+Successful publication:
+
+"Your little corner of the internet is ready."
+
+Do not hide technical problems behind vague emotional language. Provide clear error details when needed.
+
+---
+
+# 08. TEMPLATE MARKETPLACE PAGE
+
+Create a dedicated marketplace at:
+
+`/templates`
+
+Heading:
+
+"Find something that feels like them."
+
+Include:
+
+- Search.
+- Occasion filters.
+- Relationship filters.
+- Aesthetic filters.
+- Price filters.
+- Interaction filters.
+- Sort options.
+- Favourite templates.
+- Featured collections.
+
+Aesthetic filters:
+
+- Vintage.
+- Romantic.
+- Minimal.
+- Scrapbook.
+- Cinematic.
+- Cute.
+- Dark romantic.
+- Y2K.
+- Pastel.
+- Floral.
+- Editorial.
+- Playful.
+
+Interaction filters:
+
+- Love letters.
+- Photo galleries.
+- Music.
+- Countdown.
+- Interactive cake.
+- Animated flowers.
+- Memory timeline.
+- Secret messages.
+- Voice notes.
+- Interactive gift box.
+
+Sort options:
+
+- Featured.
+- Newest.
+- Price: low to high.
+- Price: high to low.
+- Popularity, only when supported by real usage data.
+
+Keep filter selections in the URL where practical.
+
+Provide responsive layouts and mobile filter drawers.
+
+Support unlimited templates using database-driven metadata.
+
+---
+
+# 09. TEMPLATE DETAILS PAGE
+
+Create a dedicated route:
+
+`/templates/[templateSlug]`
+
+Include:
+
+- Template name.
+- Large interactive preview.
+- Mobile and desktop preview.
+- Thumbnail gallery.
+- Emotional description.
+- Supported occasions.
+- Included sections.
+- Available customisation options.
+- Supported interactions.
+- Photograph requirements.
+- Music availability.
+- Price.
+- Eligible pricing packages.
+- Hosting duration.
+- Frequently asked questions.
+- Related templates.
+
+Primary CTA:
+
+"Make this yours."
+
+Secondary CTA:
+
+"Experience the demo."
+
+Provide an actual working preview.
+
+Do not display a template as available for purchase until its renderer and customisation schema are implemented.
+
+---
+
+# 10. REUSABLE TEMPLATE ENGINE
+
+Create a scalable template architecture.
+
+Every template must define:
+
+- Unique template ID.
+- Unique slug.
+- Template name.
+- Description.
+- Categories.
+- Relationship tags.
+- Aesthetic tags.
+- Thumbnail.
+- Preview media.
+- Template version.
+- Rendering component.
+- Editable field schema.
+- Default content.
+- Default theme.
+- Required media fields.
+- Optional media fields.
+- Supported animations.
+- Supported interactions.
+- Pricing eligibility.
+- Publication status.
+
+Create a template registry.
+
+Do not build separate applications for each template.
+
+The same rendering engine must support:
+
+- Public template demonstrations.
+- Homepage demonstrations.
+- Customer live preview.
+- Full-screen preview.
+- Published customer websites.
+
+Keep customer content separate from template layout code.
+
+Use validated JSON-based content schemas for each template.
+
+Adding a new template should require registering its renderer, configuration and schema without rewriting the checkout, publishing or dashboard systems.
+
+Admin users should be able to manage metadata, pricing, thumbnails, categories and availability.
+
+Do not pretend that an admin metadata form can automatically create an entirely new coded interactive template.
+
+New custom template designs may be added through the development registry.
+
+Support versioning so existing published websites are not broken when a template is updated.
+
+---
+
+# 11. INITIAL TEMPLATE — THE BIRTHDAY ARCHIVE
+
+Use the previously supplied ten-section vintage birthday scrapbook reference as the first complete template.
+
+Sections:
+
+1. Interactive birthday ticket.
+2. Personalised birthday calendar.
+3. Birthday age and vintage filmstrip.
+4. Personal birthday letter.
+5. Interactive birthday cake.
+6. Personal birthday wishes.
+7. Ten personal memories.
+8. Layered photographic collage.
+9. Shared moments.
+10. Final emotional letter.
+
+Reconstruct each reference layout as independent reusable web components.
+
+Do not use the original reference image as a single background.
+
+Every personal photograph must be replaceable.
+
+Every personal message must be editable.
+
+Dates and age must update dynamically.
+
+Preserve the original vintage scrapbook aesthetic.
+
+Implement all interactions and responsive layouts.
+
+Keep the homepage design separate from the birthday template's individual design.
+
+---
+
+# 12. CUSTOMER CREATION STUDIO
+
+Create a professional visual editor at:
+
+`/create/[templateSlug]`
+
+The editor must be simple enough for a first-time user.
+
+## Desktop layout
+
+Left sidebar:
+
+- Template section thumbnails.
+- Section navigation.
+- Completion indicators.
+- Add or remove optional sections.
+- Section visibility controls.
+- Reordering where supported.
+
+Centre:
+
+- Actual live template preview.
+- Mobile preview.
+- Desktop preview.
+- Full-screen preview.
+- Zoom controls.
+- Direct text selection.
+- Direct image selection.
+
+Right sidebar:
+
+- Contextual text controls.
+- Photo replacement.
+- Image cropping.
+- Image positioning.
+- Image rotation.
+- Font selection.
+- Text colour.
+- Background colour.
+- Accent colour.
+- Animation settings.
+- Section settings.
+
+Top toolbar:
+
+- Project name.
+- Save status.
+- Undo.
+- Redo.
+- Preview.
+- Continue to checkout.
+
+## Mobile editor
+
+Use:
+
+- Full-width live preview.
+- Horizontally scrollable section thumbnails.
+- Bottom editing drawer.
+- Large touch controls.
+- Sticky save and continue buttons.
+- Accessible image selection.
+- Clear completion indicators.
+
+Do not simply shrink the desktop three-column interface.
+
+## Guided onboarding
+
+Before opening the full editor, optionally ask:
+
+- Who is this for?
+- What is their name?
+- What is the occasion?
+- What is your name?
+- What is the important date?
+
+Use the answers to prepopulate relevant template fields.
+
+Allow the customer to skip optional questions.
+
+Do not require unnecessary personal information.
+
+## Editing functionality
+
+Customers must be able to:
+
+- Replace photographs.
+- Upload multiple photographs.
+- Reuse existing photographs.
+- Crop photographs.
+- Reposition photographs.
+- Apply non-destructive filters.
+- Edit headings.
+- Edit paragraphs.
+- Add personal notes.
+- Change captions.
+- Change colours.
+- Choose approved fonts.
+- Add or remove optional memories.
+- Select supported animations.
+- Add background music.
+- Preview all changes.
+
+Every editor control must actually work.
+
+Use the same production renderer for live preview and published websites.
+
+---
+
+# 13. OPTIONAL WRITING ASSISTANCE
+
+Provide an optional message-writing assistant if an actual AI service is configured.
+
+Examples:
+
+- Help me write a birthday message.
+- Make this sound more romantic.
+- Make it shorter.
+- Make it more playful.
+- Help me express what I feel.
+- Fix grammar.
+
+Allow users to choose a tone:
+
+- Romantic.
+- Cute.
+- Funny.
+- Emotional.
+- Casual.
+- Minimal.
+- Hinglish.
+- English.
+- Hindi.
+
+Do not automatically replace the customer's writing.
+
+Display generated suggestions for approval.
+
+Do not send private customer photographs or unrelated personal information to an AI service.
+
+Clearly disclose when personal text is sent to an external AI service.
+
+If AI credentials are unavailable, hide the AI feature or clearly mark it as unavailable.
+
+Do not generate fake AI responses.
+
+---
+
+# 14. PHOTO AND MEDIA MANAGEMENT
+
+Use Supabase Storage for actual media uploads.
+
+Implement:
+
+- JPEG support.
+- PNG support.
+- WebP support.
+- Supported mobile image conversion.
+- Multiple file uploads.
+- Drag-and-drop.
+- Mobile photo library selection.
+- Upload progress.
+- Compression.
+- Validation.
+- Crop controls.
+- Image optimisation.
+- Media reuse.
+- Media deletion.
+- Upload error recovery.
+
+Use a private storage bucket.
+
+Validate file content, type and size.
+
+Store project ownership information.
+
+Do not expose customer media through unrestricted storage access.
+
+Use authorised media delivery for published projects.
+
+Avoid unnecessary duplication when a photograph is reused across multiple sections.
+
+---
+
+# 15. BACKGROUND MUSIC
+
+Support optional music in eligible templates.
+
+Customers may:
+
+- Select an available licensed track.
+- Upload audio they have permission to use.
+- Preview audio.
+- Adjust volume.
+- Enable or disable music.
+
+Use a persistent audio player within each published experience.
+
+Do not restart music on every section transition.
+
+Handle browser autoplay restrictions correctly.
+
+Require an initial interaction when necessary.
+
+Do not include commercial copyrighted songs in a public music catalogue without appropriate rights.
+
+---
+
+# 16. CUSTOMER AUTHENTICATION
+
+Use Supabase Auth.
+
+Allow:
+
+- Email authentication.
+- Email magic links or OTP where configured.
+- Google sign-in where configured.
+
+Allow visitors to browse templates and use public demonstrations without an account.
+
+Allow users to begin customising before registration where practical.
+
+Securely associate the draft with the authenticated customer before checkout.
+
+Do not lose the customer's work during authentication.
+
+Recipients must not need an account to open a published gift website.
+
+---
+
+# 17. CUSTOMER DASHBOARD
+
+Create:
+
+`/dashboard`
+
+Use friendly branding:
+
+"Your little creations."
+
+Display:
+
+- Draft projects.
+- Published websites.
+- Expired websites.
+- Saved templates.
+- Purchase history.
+- Payment status.
+- Website expiry dates.
+
+Project actions:
+
+- Continue editing.
+- Preview.
+- Copy link.
+- Share.
+- Manage privacy.
+- Edit after publication where allowed.
+- Renew hosting where available.
+- Deactivate.
+- Delete.
+
+Clearly communicate which actions are available for each package.
+
+Do not display fake project data in production.
+
+---
+
+# 18. RAZORPAY CHECKOUT
+
+Integrate Razorpay.
+
+Use Indian rupees as the initial currency.
+
+The backend must create Razorpay orders using server-controlled prices.
+
+Do not trust frontend pricing.
+
+Checkout should include:
+
+- Selected template.
+- Selected package.
+- Photograph limits.
+- Included features.
+- Hosting duration.
+- Applicable taxes where required.
+- Final amount.
+- Customer information.
+- Terms acknowledgement.
+- Payment button.
+
+Allow available Razorpay payment methods according to the merchant configuration.
+
+Implement secure server-side payment verification.
+
+Verify:
+
+- Payment signature.
+- Order ID.
+- Payment ID.
+- Amount.
+- Currency.
+- Customer project ownership.
+- Successful payment capture.
+
+Implement signed Razorpay webhooks.
+
+Use idempotent payment processing.
+
+Never publish a project based only on a frontend payment success callback.
+
+---
+
+# 19. AUTOMATIC WEBSITE PUBLISHING
+
+After verified successful payment:
+
+1. Retrieve the correct customer project.
+2. Validate the selected template and content.
+3. Validate package eligibility and media limits.
+4. Create a publication snapshot.
+5. Generate a cryptographically random unique slug.
+6. Set the publication status.
+7. Calculate the expiry date.
+8. Create the final shareable website URL.
+9. Display the publication success page.
+
+Use a dynamic route such as:
+
+`/for/[slug]`
+
+Example:
+
+`formyperson.com/for/riya-x8k29m4p`
+
+The domain above is illustrative until the actual domain is configured.
+
+Do not deploy a separate application for every customer.
+
+Use one central Next.js application.
+
+Retrieve the published content from Supabase.
+
+Render the correct template version dynamically.
+
+Prevent duplicate publication when the same payment event is received more than once.
+
+Unpaid projects must remain inaccessible through public recipient routes.
+
+---
+
+# 20. PUBLICATION SUCCESS EXPERIENCE
+
+Create a memorable post-purchase experience.
+
+Display a small tasteful confetti animation.
+
+Main heading:
+
+"It's ready for your person."
+
+Supporting copy:
+
+"All those little memories now have their own little corner of the internet."
+
+Display:
+
+- Final website preview.
+- Shareable URL.
+- Copy link button.
+- WhatsApp sharing.
+- Native device sharing.
+- Downloadable QR code.
+- Hosting expiry information.
+- Privacy settings.
+- Open website button.
+
+Allow Instagram sharing through copying the link or supported native sharing functionality.
+
+Do not pretend Instagram provides a universal direct website-link sharing API.
+
+Include a suggested optional sharing message:
+
+"Hey, I made something for you. Open this when you have a little time."
+
+Allow customers to customise the sharing message.
+
+---
+
+# 21. PUBLISHED RECIPIENT EXPERIENCE
+
+Published websites must feel independent from the main marketplace.
+
+Do not show:
+
+- Marketplace navigation.
+- Checkout.
+- Pricing.
+- Customer editor.
+- Admin dashboard.
+- Upload controls.
+- Advertisements.
+- Unnecessary promotional banners.
+
+The recipient should experience only the personalised digital gift.
+
+Use:
+
+- Template-specific animations.
+- Responsive layouts.
+- Personal photographs.
+- Personal messages.
+- Interactive elements.
+- Optional music.
+- Replay functionality.
+
+Any ForMyPerson attribution should be subtle and configurable according to the purchased package.
+
+Personal websites must not be indexed by search engines by default.
+
+Support optional password protection where available.
+
+A shareable URL alone must not be described as fully private.
+
+---
+
+# 22. ADMIN DASHBOARD
+
+Create a protected admin dashboard at:
+
+`/admin`
+
+Use a professional, clean operational interface rather than the decorative storefront aesthetic.
+
+## Overview
+
+Display real database-derived metrics:
+
+- Total customers.
+- Total projects.
+- Draft projects.
+- Published websites.
+- Expired websites.
+- Total orders.
+- Successful payments.
+- Pending payments.
+- Failed payments.
+- Gross revenue.
+- Refunds.
+- Net collected revenue where calculable.
+- Template performance.
+- Conversion metrics where tracked.
+
+## Template management
+
+Allow administrators to:
+
+- Register template metadata.
+- Upload thumbnails.
+- Update descriptions.
+- Manage categories.
+- Manage tags.
+- Manage pricing eligibility.
+- Feature templates.
+- Set Coming Soon status.
+- Activate templates.
+- Deactivate templates.
+- Manage template versions.
+- Preview templates.
+
+## Category management
+
+Allow unlimited categories.
+
+Support:
+
+- Category name.
+- Slug.
+- Description.
+- Thumbnail.
+- Display order.
+- Visibility.
+- Featured status.
+
+## Pricing management
+
+Allow administrators to configure:
+
+- Package name.
+- Price.
+- Currency.
+- Photograph limit.
+- Audio limit.
+- Hosting duration.
+- Eligible templates.
+- Supported features.
+- Renewal price.
+- Availability.
+
+Do not hardcode package prices throughout the frontend.
+
+## Website management
+
+Allow administrators to:
+
+- Search websites.
+- View project status.
+- Manage expiry.
+- Deactivate websites.
+- Reactivate eligible websites.
+- Process deletion requests.
+- Review reported content.
+
+Administrative access to personal customer content should be restricted, logged and used only when operationally necessary.
+
+## Order management
+
+Include:
+
+- Customer details.
+- Order ID.
+- Razorpay order ID.
+- Payment ID.
+- Payment status.
+- Purchased package.
+- Purchased template.
+- Amount.
+- Creation date.
+- Refund status.
+
+## Homepage management
+
+Allow administrators to manage:
+
+- Featured templates.
+- Featured occasions.
+- Homepage promotional copy.
+- Seasonal collections.
+- Genuine testimonials.
+- Announcement banners.
+- FAQ content.
+
+The main homepage should be maintainable without editing source code for every seasonal update.
+
+---
+
+# 23. DATABASE ARCHITECTURE
+
+Use Supabase PostgreSQL.
+
+Create appropriate relational tables for:
+
+- profiles
+- roles
+- categories
+- templates
+- template_versions
+- template_categories
+- pricing_plans
+- plan_templates
+- projects
+- project_media
+- project_versions
+- publications
+- orders
+- payments
+- webhook_events
+- favourites
+- reviews
+- homepage_settings
+- analytics_events
+- admin_audit_logs
+
+Each project must contain:
+
+- Unique project ID.
+- Owner ID.
+- Template ID.
+- Template version.
+- Personalisation content.
+- Theme configuration.
+- Draft status.
+- Publication status.
+- Unique publication slug.
+- Created date.
+- Updated date.
+- Published date.
+- Expiry date.
+
+Use validated JSONB content where appropriate for template-specific data.
+
+Use foreign keys, unique constraints and indexes.
+
+Use database migrations.
+
+Implement Row Level Security.
+
+Never expose service-role credentials to the client.
+
+---
+
+# 24. TECHNOLOGY STACK
+
+Use:
+
+- Next.js App Router.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Custom CSS for creative compositions.
+- Motion for React.
+- GSAP only where genuinely necessary.
+- Supabase PostgreSQL.
+- Supabase Auth.
+- Supabase Storage.
+- Razorpay.
+- Zod validation.
+- Vercel deployment.
+- Next.js Image optimisation.
+- Lucide icons where appropriate.
+
+Use stable compatible dependency versions.
+
+Do not install libraries without a clear purpose.
+
+Do not use a large UI framework that compromises the distinctive brand identity.
+
+Build reusable components.
+
+---
+
+# 25. ROUTE STRUCTURE
+
+Implement:
+
+`/`
+
+Main homepage.
+
+`/templates`
+
+Template marketplace.
+
+`/templates/[templateSlug]`
+
+Template details.
+
+`/occasions/[categorySlug]`
+
+Occasion collection.
+
+`/demo/[templateSlug]`
+
+Interactive template demonstration.
+
+`/create/[templateSlug]`
+
+Customer editor.
+
+`/preview/[projectId]`
+
+Authorised project preview.
+
+`/checkout/[projectId]`
+
+Checkout.
+
+`/success/[orderId]`
+
+Verified publication success.
+
+`/for/[slug]`
+
+Published personalised website.
+
+`/dashboard`
+
+Customer creations.
+
+`/dashboard/projects/[projectId]`
+
+Project management.
+
+`/dashboard/orders`
+
+Purchase history.
+
+`/dashboard/favourites`
+
+Saved templates.
+
+`/admin`
+
+Admin dashboard.
+
+`/pricing`
+
+Pricing information.
+
+`/help`
+
+Help centre.
+
+`/privacy`
+
+Privacy policy.
+
+`/terms`
+
+Terms and conditions.
+
+`/refund-policy`
+
+Refund policy.
+
+Implement appropriate API routes and server-side functions for projects, uploads, payments, webhooks, publication and administration.
+
+---
+
+# 26. SECURITY AND PRIVACY
+
+Implement:
+
+- Secure authentication.
+- Server-side authorisation.
+- Row Level Security.
+- Protected admin routes.
+- Private media storage.
+- Validated file uploads.
+- Input sanitisation.
+- Rate limiting.
+- Payment verification.
+- Webhook verification.
+- Idempotent publishing.
+- Cryptographically random public slugs.
+- Optional password protection.
+- Secure environment variables.
+- Customer-controlled deletion.
+- Expiry enforcement.
+- Media cleanup.
+- Administrative audit logs.
+
+Prevent cross-customer data access.
+
+Never trust client-provided user IDs, prices, publication status or administrative permissions.
+
+Do not render unsanitised customer HTML.
+
+Do not expose unpublished projects.
+
+Ensure published media access respects publication status, expiry and privacy settings.
+
+Avoid collecting unnecessary personal information.
+
+---
+
+# 27. MOBILE-FIRST EXPERIENCE
+
+Gen Z customers will frequently discover the platform through mobile social media.
+
+Prioritise the mobile experience.
+
+Test at:
+
+- 320px.
+- 360px.
+- 375px.
+- 390px.
+- 430px.
+- 768px.
+- 1024px.
+- 1440px.
+
+Mobile requirements:
+
+- Fast initial loading.
+- Readable typography.
+- No horizontal overflow.
+- Accessible navigation.
+- Large touch targets.
+- Smooth scrolling.
+- Optimised images.
+- Lightweight animations.
+- Easy template filtering.
+- Simple photo uploads.
+- Comfortable editing.
+- Clear checkout.
+- Native sharing support.
+
+Do not rely on desktop hover effects for essential functionality.
+
+---
+
+# 28. PERFORMANCE
+
+Target strong Core Web Vitals.
+
+Use:
+
+- Server components where appropriate.
+- Client components only for required interactivity.
+- Lazy loading.
+- Responsive image sizes.
+- Efficient font loading.
+- Code splitting.
+- Optimised SVG.
+- Dynamic imports for heavy editors.
+- Animation cleanup.
+- Reduced-motion support.
+- Appropriate caching.
+
+Do not load every template renderer on the homepage.
+
+Do not preload all template videos.
+
+Do not load all customer photographs immediately.
+
+Pause offscreen animations.
+
+Avoid unnecessary re-renders.
+
+Use CSS transforms and opacity for most animations.
+
+Do not sacrifice loading speed for decorative effects.
+
+---
+
+# 29. SEO AND DISCOVERABILITY
+
+Optimise the public marketplace for search engines.
+
+Create unique metadata for:
+
+- Homepage.
+- Occasion pages.
+- Template pages.
+- Pricing page.
+
+Target relevant search intent such as:
+
+- Personalised birthday website.
+- Digital birthday surprise.
+- Website gift for girlfriend.
+- Anniversary website gift.
+- Personalised love letter website.
+- Valentine's Day digital gift.
+- Best friend surprise website.
+- Long-distance relationship gift.
+- New Year surprise website.
+
+Implement appropriate Open Graph metadata.
+
+Use branded social-sharing images for public marketplace pages.
+
+Do not expose personal recipient photographs or messages in social preview metadata without explicit customer permission.
+
+Keep private and published personal project pages out of search indexes by default.
+
+---
+
+# 30. ANALYTICS AND CONVERSION TRACKING
+
+Implement privacy-conscious analytics.
+
+Track relevant events:
+
+- Homepage viewed.
+- Occasion selected.
+- Template viewed.
+- Template preview opened.
+- Template favourited.
+- Creation started.
+- Draft saved.
+- Preview completed.
+- Checkout started.
+- Payment completed.
+- Website published.
+- Link copied.
+- Website shared.
+
+Do not send personal messages, recipient names, photographs or private project content to analytics services.
+
+Support configurable analytics integrations.
+
+Display meaningful aggregate conversion metrics in the admin dashboard.
+
+---
+
+# 31. CODE QUALITY — STRICT REQUIREMENTS
+
+Do not create AI-generated boilerplate that is not used.
+
+Do not create unnecessary files.
+
+Do not create duplicate components.
+
+Do not leave unused imports.
+
+Do not install unnecessary packages.
+
+Do not create decorative buttons without functionality.
+
+Do not fake successful API calls.
+
+Do not fake payments.
+
+Do not fake database persistence.
+
+Do not fake customer reviews.
+
+Do not create a static prototype and claim it is a complete full-stack application.
+
+Use strict TypeScript.
+
+Use clear component boundaries.
+
+Use reusable utilities.
+
+Implement loading, error and empty states.
+
+Remove dead code.
+
+Keep the architecture maintainable.
+
+Run linting, type checking and production builds.
+
+Resolve errors before declaring implementation complete.
+
+---
+
+# 32. DEVELOPMENT PHASES
+
+Implement the application systematically.
+
+Phase 1:
+
+Define brand identity, design tokens, typography and reusable UI components.
+
+Phase 2:
+
+Build the complete homepage with all seventeen sections.
+
+Prioritise visual quality, responsive behaviour and genuine interactions.
+
+Phase 3:
+
+Implement the marketplace, category filters and template detail pages.
+
+Phase 4:
+
+Create the reusable template registry and implement The Birthday Archive.
+
+Phase 5:
+
+Build the customer customisation studio and real-time preview.
+
+Phase 6:
+
+Implement authentication, database integration and secure media uploads.
+
+Phase 7:
+
+Implement draft saving, customer dashboard and favourites.
+
+Phase 8:
+
+Integrate Razorpay checkout and verified payment processing.
+
+Phase 9:
+
+Implement automatic publishing and dynamic recipient routes.
+
+Phase 10:
+
+Build the admin dashboard and configurable pricing system.
+
+Phase 11:
+
+Implement analytics, SEO, privacy controls and operational management.
+
+Phase 12:
+
+Perform comprehensive responsive, functional, security and performance testing.
+
+Do not stop after completing the homepage.
+
+Do not attempt to disguise incomplete backend functionality.
+
+If Supabase or Razorpay credentials are unavailable, implement clearly labelled development functionality and provide exact setup instructions.
+
+---
+
+# 33. FINAL ACCEPTANCE TESTS
+
+The project is complete only when the following work:
+
+1. Visitors can explore the animated homepage.
+2. All homepage interactions function correctly.
+3. Visitors can select a relationship and occasion.
+4. Visitors can filter the template marketplace.
+5. Visitors can open genuine template demonstrations.
+6. Visitors can select a template.
+7. Customers can customise personal text.
+8. Customers can upload and replace photographs.
+9. Customers can preview the actual website.
+10. Customer drafts persist securely.
+11. Customers can select a valid pricing package.
+12. Razorpay orders are created securely.
+13. Payment is verified on the backend.
+14. Unpaid websites remain inaccessible.
+15. Successful payments publish the correct project.
+16. Each project receives a unique shareable URL.
+17. Different customers receive different personalised content.
+18. Recipients can open websites without accounts.
+19. Customer editing controls never appear on recipient websites.
+20. Administrators can manage categories, templates and pricing.
+21. Administrators can manage orders and website expiry.
+22. Mobile layouts are fully functional.
+23. Personal customer information is protected.
+24. No fake statistics or unsupported functionality remain.
+25. The application passes type checking and production build checks.
+
+---
+
+# 34. FINAL CREATIVE DIRECTION
+
+The finished ForMyPerson platform must not feel like another AI-generated website.
+
+It must feel like a distinctive internet brand built for young people who love aesthetics, meaningful gestures, photography, memories and personal experiences.
+
+The homepage must make visitors think of someone special.
+
+The marketplace must make visitors want to explore.
+
+The editor must make personalisation feel effortless.
+
+The payment experience must feel trustworthy.
+
+The published website must make the recipient feel genuinely cared for.
+
+The four priorities are:
+
+1. Emotional connection.
+2. Interactive and aesthetic storytelling.
+3. Effortless personalisation.
+4. Secure automated purchasing and publishing.
+
+Build ForMyPerson as a scalable digital gifting platform that can grow from a single birthday scrapbook template into hundreds of interactive templates for every kind of occasion and relationship.
+
+The final brand message is:
+
+"Some feelings deserve more than a text."
+
+Make the website embody that message in every interaction.
